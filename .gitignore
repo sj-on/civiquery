@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.devcontainer/
+postgres_data/  # If you mapped volumes in docker-compose

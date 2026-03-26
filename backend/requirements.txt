@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+google-play-scraper
+celery
+redis
+sqlalchemy
+psycopg2-binary
+nltk
